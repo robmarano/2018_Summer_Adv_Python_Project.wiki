@@ -28,7 +28,7 @@ Vlad - data analysis, charts <br/>
 5. connect to AWS <br/>
 
 # **Stretch goals/additional ideas:**<br/>
--create a twitter account to automatically tweet the results of data analysis -- would have to create a gmail for it<br/>
--use webscraping along with or instead of API
+1. create a twitter account to automatically tweet the results of data analysis -- would have to create a gmail for it<br/>
+2. use webscraping along with or instead of API
 
 
