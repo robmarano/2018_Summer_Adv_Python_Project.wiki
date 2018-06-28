@@ -33,4 +33,8 @@ Vlad - data analysis, charts <br/>
 2. use webscraping along with or instead of API <br/>
 3. user registration to access data on website<br/>
 
+#**Resources** <br/>
+https://python-twitter.readthedocs.io/en/latest/ <br/>
+https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-django.html
+
 
