@@ -1,4 +1,7 @@
 July 10th
+
+Yasha, Celestino, Kelly
+
 --Yasha will create a provisional business requirements document
 
 -Celestino has website up and running and is working on authentication 
