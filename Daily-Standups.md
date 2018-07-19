@@ -23,7 +23,9 @@ This is a Template
 * Assigned PM for Project
 
 ### What will I do / have I done today?
-* Review of Open Issues / Request Updates from Team
+* Update Daily Standups Wiki
+   * Added a template at head of document.
+* Review of Open Issues / Request Updates from Team / Add necessary Issues
   * Closed [Issue 14](https://github.com/robmarano/2018_Summer_Adv_Python_Project/issues/14)
 * Work on Gap Document
 * Research Wireframe, and assign the task
