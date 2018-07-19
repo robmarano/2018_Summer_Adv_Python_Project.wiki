@@ -4,7 +4,7 @@ Answer the following at the beginning of each day:
 ***
 
 This is a Template
-## Enter Date of there is none, else just copy remaining lines
+## <date> - if no entry
 ### @yourname
 ### What did I do yesterday?
 * Item 1
