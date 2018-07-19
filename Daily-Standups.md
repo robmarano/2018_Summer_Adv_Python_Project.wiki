@@ -15,6 +15,22 @@ This is a Template
 * Item 3
 
 ***
+This is a Template
+## 2018-07-19
+### @kellycarmody
+### What did I do yesterday?
+* Item 1
+  * Met with class and Rob
+  * Took notes on expectations about project
+### What will I do / have I done today?
+  * Added to Yasha's notes in wiki from yesterday's class
+  * Review and understand outstanding issues-where we are in project
+      *Become familiar with issue cards and project layout in  github
+  * Research use case diagram
+  * Research uml diagram
+     *Report back to James with findings
+### What blockers do I have?
+ * None yet
 
 ## 2018-07-19
 ### @jamesravenell
