@@ -1,8 +1,19 @@
 # Team Daily Standups
 Answer the following at the beginning of each day:
-What did I do yesterday?
-What will I do today?
-What blockers do I have?
+
+***
+
+This is a Template
+## Enter Date of there is none, else just copy remaining lines
+### @yourname
+### What did I do yesterday?
+* Item 1
+### What will I do today?
+* Item 2
+### What blockers do I have?
+* Item 3
+
+***
 
 ## 2018-07-19
 ### @jamesravenell
@@ -10,6 +21,8 @@ What blockers do I have?
 * Met with Class and Rob for assessment.
 * Assigned at PM for Project
 ### What will I do today?
+* Review of Open Issues / Request Updates from Team
+
 * Work on Gap Document
 * Research Wireframe, and assign the task
 * Research Dataflow, and assign the task
