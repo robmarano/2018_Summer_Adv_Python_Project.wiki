@@ -25,6 +25,7 @@ This is a Template
 ### What will I do / have I done today?
 * Team meeting to discuss gap report and other components
 * Will research and investigate AWS Data Pipeline and Celery for scheduling of script execution 
+* Read up on AWS S3 and how we will use it to work with DynoamoDB
 ### What blockers do I have?
 * No previous experience with scheduling 
 ### @kellycarmody
