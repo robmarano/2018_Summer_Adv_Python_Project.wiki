@@ -15,6 +15,20 @@ This is a Template
 * Item 3
 
 ***
+
+## 2018-07-20
+### @kellycarmody
+### What did I do yesterday?
+* Team meeting
+  * updated notes on project wiki from meeting
+* Familiarized self with outstanding issues, uml diagrams
+### What will I do / have I done today?
+* Research Data pipeline, different stages in data pipeline and which services will need to be used in which order
+* Investigate querying methods on dynamoDB, format that our data will come in for analysis in datafames
+### What blockers do I have?
+* Still trying to understand how all pieces of project fit together in entirety, and what needs to be done next
+
+***
 ## 2018-07-20
 ### @yvr2
 ### What did I do yesterday?
@@ -52,6 +66,7 @@ This is a Template
 * Read up on AWS S3 and how we will use it to work with DynoamoDB
 ### What blockers do I have?
 * No previous experience with scheduling 
+
 ### @kellycarmody
 ### What did I do yesterday?
 * Item 1
@@ -64,6 +79,8 @@ This is a Template
   * Research use case diagram
   * Research uml diagram
      *Report back to James with findings
+  *Had meeting with team
+  *Updated wiki with meeting notes
 ### What blockers do I have?
  * None yet
 
