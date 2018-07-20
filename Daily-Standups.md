@@ -15,6 +15,17 @@ This is a Template
 * Item 3
 
 ***
+## 2018-07-20
+### @yvr2
+### What did I do yesterday?
+* Team meeting 
+* Began reading about Celery and Data Pipeline
+### What will I do / have I done today?
+* Continue looking into components and implementation of AWS Data Pipeline: Pipeline definition file and task runner. Experiment with getting a test implementation running.
+* Compare Celery and RQ for scheduling, based on the size or our project and ease of integration with DynamoDB
+### What blockers do I have?
+* Anxiety
+
 
 ## 2018-07-19
 
