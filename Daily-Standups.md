@@ -17,6 +17,18 @@ This is a Template
 ***
 This is a Template
 
+@celestinosalim
+
+What did I do yesterday?
+
+Class meeting, set a deadline for the project, presented what we had.
+
+What will I do / have I done today?
+Gonna work with the views on django / check what I needed to work on.
+
+What blockers do I have?
+security on website (HTTPS)
+
 ## 2018-07-19
 ### @yvr2
 ### What did I do yesterday?
