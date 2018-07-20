@@ -15,19 +15,20 @@ This is a Template
 * Item 3
 
 ***
-This is a Template
 
-@celestinosalim
+## 2018-07-19
 
-What did I do yesterday?
+###@celestinosalim
 
-Class meeting, set a deadline for the project, presented what we had.
+###What did I do yesterday?
 
-What will I do / have I done today?
-Gonna work with the views on django / check what I needed to work on.
+* Class meeting, set a deadline for the project, presented what we had.
 
-What blockers do I have?
-security on website (HTTPS)
+###What will I do / have I done today?
+* Gonna work with the views on django / check what I needed to work on.
+
+###What blockers do I have?
+* security on website (HTTPS)
 
 ## 2018-07-19
 ### @yvr2
