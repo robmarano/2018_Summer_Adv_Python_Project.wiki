@@ -16,7 +16,17 @@ This is a Template
 
 ***
 This is a Template
+
 ## 2018-07-19
+### @yvr2
+### What did I do yesterday?
+* Class meeting, took notes on project plan and expectations and posted to wiki
+  
+### What will I do / have I done today?
+* Team meeting to discuss gap report and other components
+* Will research and investigate AWS Data Pipeline and Celery for scheduling of script execution 
+### What blockers do I have?
+* No previous experience with scheduling 
 ### @kellycarmody
 ### What did I do yesterday?
 * Item 1
