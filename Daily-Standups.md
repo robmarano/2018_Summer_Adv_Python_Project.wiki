@@ -15,6 +15,16 @@ This is a Template
 * Item 3
 
 ***
+## 2018-07-23
+### @yvr2
+### What will I do / have I done today?
+* I'm going to continue working through the Celery tutorial, next step is to actually save task output.
+* Team meeting tonight 
+* Took a glance at Balsamiq last night but will take a more in depth look tonight, time permitting, as James has assigned the wireframe as a team effort. I do think it will help understand the big picture to do it collectively. 
+
+### What blockers do I have?
+* I have a job interview on Wednesday and prepping for that needs to be my priority over the next couple days.
+
 ## 2018-07-22
 ### @yvr2
 ### What will I do / have I done today?
