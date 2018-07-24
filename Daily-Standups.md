@@ -14,7 +14,21 @@ This is a Template
 ### What blockers do I have?
 * Item 3
 
-This is a Template
+
+
+
+## 2018-07-24
+### @kellycarmody
+### What did I do yesterday?
+* Watched tutorials on wireframes, developed 11 sample brainstorming wireframes of ideas for website layout, and uploaded them on github for review by team
+### What will I do / have I done today?
+* Watched tutorial on S3 and created sample S3 bucket
+* Created sample dynamodb table on AWS
+* Created sample data pipeline template trying to send data from dynamo db table to S3 bucket, setting hourly scheduling 
+  and examining components involved in pipeline
+### What blockers do I have?
+* Actual Dynamodb table is not set up yet
+* Didn't have time to get scheduling fully operational yet
 
 ***
 ## 2018-07-24
