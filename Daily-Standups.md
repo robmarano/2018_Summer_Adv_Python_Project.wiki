@@ -4,8 +4,8 @@ Answer the following at the beginning of each day:
 ***
 
 This is a Template
-## Add date - if no entry
-### @yourname
+## date
+### @name
 ### What did I do yesterday?
 * Item 1
   * Sub Item
@@ -13,6 +13,17 @@ This is a Template
 * Item 2
 ### What blockers do I have?
 * Item 3
+
+This is a Template
+## 2018-07-23
+### @kellycarmody
+### What did I do yesterday?
+* Researched Data pipeline, played around with templates
+### What will I do / have I done today?
+* Made some brainstorming wireframes on balsamiq
+### What blockers do I have?
+* Full content that will be on website hasn't been agreed upon yet
+
 
 ***
 ## 2018-07-23
