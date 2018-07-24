@@ -17,6 +17,21 @@ This is a Template
 This is a Template
 
 ***
+## 2018-07-24
+### @jamesravenell
+### What did I do yesterday?
+* Worked on boto3 for dynamodb
+  * Trying to get a working version of code for db item additions
+
+### What will I do / have I done today?
+* Update Daily Standups Wiki
+* Review of Open Issues / Request Updates from Team / Add necessary Issues
+   * Created [Issue 18: Create DynamoDB Table](https://github.com/robmarano/2018_Summer_Adv_Python_Project/issues/18)
+  
+### What blockers do I have?
+* Knowledge gaps
+
+
 
 ## 2018-07-24
 ### @yvr2
