@@ -7,13 +7,12 @@ This is a Template
 ## date
 ### @name
 ### What did I do yesterday?
-* Worked on getting a results backend running for the Celery process using RabbitMQ.  
-* Familiarized myself with the Balsamiq interface and threw together a quick wireframe. 
+* Item 1
+  * Sub Item
 ### What will I do / have I done today?
-* Will work more on the backend configuration for Celery.
-* Team meeting.
+* Item 2
 ### What blockers do I have?
-
+* Item 3
 
 This is a Template
 
@@ -22,12 +21,13 @@ This is a Template
 ## 2018-07-24
 ### @yvr2
 ### What did I do yesterday?
-* I 
-  * Sub Item
+* Worked on getting a results backend running for the Celery process using RabbitMQ.  
+* Familiarized myself with the Balsamiq interface and threw together a quick wireframe. 
 ### What will I do / have I done today?
-* Item 2
+* Will work more on the backend configuration for Celery.
+* Team meeting.
 ### What blockers do I have?
-* Item 3
+* Job interview tomorrow so I need to turn in early tonight.
 
 ## 2018-07-23
 ### @vlad
