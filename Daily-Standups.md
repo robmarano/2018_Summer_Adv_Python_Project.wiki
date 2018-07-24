@@ -15,6 +15,24 @@ This is a Template
 * Item 3
 
 This is a Template
+
+## 2018-07-23
+### @vlad
+### What did I do today?
+
+* Team meeting
+* Started work on UMP Diagram
+* Work to Resolve issue for Celestino to get data Frames and Charts using Kelly csv file
+
+### What will I do / have I done today?
+* Continue Work on Project UML diagram
+* Continue on the Celestino issue
+
+### What blockers do I have?
+* None
+***
+
+
 ## 2018-07-23
 ### @kellycarmody
 ### What did I do yesterday?
@@ -39,18 +57,7 @@ This is a Template
 ## 2018-07-22
 ### @yvr2
 ### What will I do / have I done today?
-* I tried to activate a data pipeline on AWS to test/explore functionality, but it requires some setup with S3, will have to familiarize myself with that. It seems like a prerequisite for activating the pipeline is getting S3 storage setup in order to define parameters for the pipeline. I think S3 is involved in how output will be stored each time the scheduler runs.
-
-  * Once we understand the DynamoDB portion better and have a table to work with, there are two pipeline templates for                       dataflow between DynamoDB and S3. 
-
-* I went through the Celery intro tutorial. Installed Erlang and RabbitMQ dependencies and got a task to run with Celery. Celery uses an @app.task decorator in a task definition script, which I think our API call will be under as a function. We can then integrate Celery by adding it in the Django directory. I downloaded Celestino's webapp files in order to work on the integration.
-
-
-### What blockers do I have?
-* I'm starting to understand how Celery works but unsure of how it will integrate into the rest of the project.
-
-
-## 2018-07-20
+* I tried to activate a data pipeline on AWS to test/explore functionality, but it requires some setup with S3, will have to familiarize myself with that. It seems like a prerequisite for activating the pipeline is getting S3 storage setup in order to define parameters for the pipeline. I think S3 is involved in how output will be stored each time the scheduler ## 2018-07-20
 ### @vlad
 ### What did I do yesterday?
 
@@ -65,6 +72,17 @@ This is a Template
 ### What blockers do I have?
 * None
 ***
+runs.
+
+  * Once we understand the DynamoDB portion better and have a table to work with, there are two pipeline templates for                       dataflow between DynamoDB and S3. 
+
+* I went through the Celery intro tutorial. Installed Erlang and RabbitMQ dependencies and got a task to run with Celery. Celery uses an @app.task decorator in a task definition script, which I think our API call will be under as a function. We can then integrate Celery by adding it in the Django directory. I downloaded Celestino's webapp files in order to work on the integration.
+
+
+### What blockers do I have?
+* I'm starting to understand how Celery works but unsure of how it will integrate into the rest of the project.
+
+
 
 ## 2018-07-20
 ### @kellycarmody
