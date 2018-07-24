@@ -50,20 +50,20 @@ This is a Template
 * I'm starting to understand how Celery works but unsure of how it will integrate into the rest of the project.
 
 
-##2018-07-20
-###@vlad
-###What did I do yesterday?
+## 2018-07-20
+### @vlad
+### What did I do yesterday?
 
-*Team meeting
-*Updated high-level architecture diagram
-*Provided data Frames and Charts code to Celestino
+* Team meeting
+* Updated high-level architecture diagram
+* Provided data Frames and Charts code to Celestino
 
-###What will I do / have I done today?
-*Work on Project UML diagram
-*Read up on AWS Python API
+### What will I do / have I done today?
+* Work on Project UML diagram
+* Read up on AWS Python API
 
-###What blockers do I have?
-*None
+### What blockers do I have?
+* None
 ***
 
 ## 2018-07-20
