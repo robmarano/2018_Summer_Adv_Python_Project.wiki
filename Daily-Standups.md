@@ -52,14 +52,17 @@ This is a Template
 
 ##2018-07-20
 ###@vlad
-##What did I do yesterday?
+###What did I do yesterday?
+
 *Team meeting
 *Updated high-level architecture diagram
 *Provided data Frames and Charts code to Celestino
-##What will I do / have I done today?
+
+###What will I do / have I done today?
 *Work on Project UML diagram
 *Read up on AWS Python API
-##What blockers do I have?
+
+###What blockers do I have?
 *None
 
 ## 2018-07-20
