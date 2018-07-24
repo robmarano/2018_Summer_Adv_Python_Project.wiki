@@ -39,6 +39,7 @@ This is a Template
 * Researched Data pipeline, played around with templates
 ### What will I do / have I done today?
 * Made some brainstorming wireframes on balsamiq
+* Tomorrow will take over setting up S3 and trying to define parameters of pipeline from Yasha while he preps for interview, hopefully will have something to show for meeting
 ### What blockers do I have?
 * Full content that will be on website hasn't been agreed upon yet
 
