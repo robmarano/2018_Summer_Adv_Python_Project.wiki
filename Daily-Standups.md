@@ -14,7 +14,16 @@ This is a Template
 ### What blockers do I have?
 * Item 3
 
+## 2018-07-24
+### @celestinosalim
+### What did I do yesterday?
+* Learned more about AWS, shared today a simple but perfect explanation of AWS with the team.
+ 
+### What will I do / have I done today?
+* Team meeting, decided together how we want the data to be shown to the user.
 
+### What blockers do I have?
+* SSL/HTTPS trying to get free certification / Being working a lot, don't have this week lot of time to work on the project.
 
 
 ## 2018-07-24
