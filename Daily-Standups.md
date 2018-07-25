@@ -15,6 +15,26 @@ This is a Template
 * Item 3
 
 ## 2018-07-24
+### @vlad
+### What did I do today?
+
+* Team meeting
+* Started work on UMP Diagram
+* Resolved issue for Celestino to get data Frames and Charts using Kelly csv file
+
+### What will I do / have I done today?
+* Continue Work on Project UML diagram
+
+
+### What blockers do I have?
+* UML Diagram is for data?
+***
+
+
+
+
+
+## 2018-07-24
 ### @celestinosalim
 ### What did I do yesterday?
 * Learned more about AWS, shared today a simple but perfect explanation of AWS with the team.
