@@ -37,10 +37,10 @@ This is a Template
 ### What did I do yesterday?
 * Looked at resources that Celestino shared about AWS
 ### What will I do / have I done today?
-* Continue experimenting with data pipeline between Dynamodb and S3, see if I can get it to run
 * Finish watching AWS videos that Celestino shared
+* Got data pipeline and scheduling to work, had sample dynamodb table I made sent to S3 bucket every hour over the course of a day, it worked, but now we just have to integrate that piece into everything else with real time changing data
 ### What blockers do I have?
-* Working with small limited dataset in Dynamodb, need to do more troubleshooting to get scheduler to run, now it says it's ready for task execution but won't run
+* Working with small limited dataset in Dynamodb, need to figure out how to connect real time streaming and all other pieces
 
 
 ## 2018-07-26
