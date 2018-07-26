@@ -15,6 +15,16 @@ This is a Template
 * Item 3
 
 ***
+## 2018-07-26
+### @kellycarmody
+### What did I do yesterday?
+* Looked at resources that Celestino shared about AWS
+### What will I do / have I done today?
+* Continue experimenting with data pipeline between Dynamodb and S3, see if I can get it to run
+* Finish watching AWS videos that Celestino shared
+### What blockers do I have?
+* Working with small limited dataset in Dynamodb, need to do more troubleshooting to get scheduler to run, now it says it's ready for task execution but won't run
+
 
 ## 2018-07-26
 ### @yvr2
