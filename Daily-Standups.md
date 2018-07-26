@@ -14,6 +14,16 @@ This is a Template
 ### What blockers do I have?
 * Item 3
 
+## 2018-07-26
+### @yvr2
+### What did I do yesterday?
+* Reviewed notes from Tuesday's meeting
+* Installed django-celery, a package which integrates django as backend for celery. Sounds like what we need.
+### What will I do / have I done today?
+* Hoping to put some work into getting results saved into a data backend for celery so I can move forward to the django specific tutorial.
+* Will look into the resources that Celestino shared, I think it might be helpful as I'm having trouble reconciling AWS' task scheduling tool in the data pipeline, with Rob's recommendation of utilizing Celery. Do they have elements that we need exclusively or are we choosing one over the other? Celestino had a similar question about overlapping functionality of DynamoBD and AWS resources.  Kelly's made some headway with the data pipeline so it'll be useful to compare notes. We started discussing this on Tuesday.
+
+
 ## 2018-07-24
 ### @vlad
 ### What did I do today?
