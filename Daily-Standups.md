@@ -15,6 +15,23 @@ This is a Template
 * Item 3
 
 ***
+## 2018-07-24
+### @vlad
+### What did I do today?
+
+* Started work on UML Diagram, got Visio at work as it was removed when not used
+
+### What will I do / have I done today?
+* Continue Work on Project UML diagram
+* Discuss the plans for keywords and charts (how many)
+
+
+### What blockers do I have?
+* For UML Diagram data fields we plan to have?
+***
+
+
+
 ## 2018-07-26
 ### @kellycarmody
 ### What did I do yesterday?
@@ -41,7 +58,7 @@ This is a Template
 ### What did I do today?
 
 * Team meeting
-* Started work on UMP Diagram
+* Started work on UML Diagram
 * Resolved issue for Celestino to get data Frames and Charts using Kelly csv file
 
 ### What will I do / have I done today?
