@@ -19,7 +19,7 @@ This is a Template
 ## 2018-07-26
 ### @yvr2
 ### What did I do yesterday?
-* Reviewed notes from Tuesday's meeting
+* Reviewed my notes from Tuesday's meeting
 * Installed django-celery, a package which integrates django as backend for celery. Sounds like what we need.
 ### What will I do / have I done today?
 * Hoping to put some work into getting results saved into a data backend for celery so I can move forward to the django specific tutorial.
