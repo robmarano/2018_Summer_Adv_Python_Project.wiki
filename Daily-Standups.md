@@ -15,6 +15,18 @@ This is a Template
 * Item 3
 
 ***
+
+## 2018-07-30
+### @celestinosalim
+### What did I do yesterday?
+* Learned how to use Route 53 and Certificate Manager.
+
+### What will I do / have I done today?
+* Get the domain for our website.
+
+### What blockers do I have?
+* SSL/HTTPS Still working on the certification.
+
 ## 2018-07-26
 ### @vlad
 ### What did I do today?
