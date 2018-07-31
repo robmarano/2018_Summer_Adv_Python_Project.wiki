@@ -16,6 +16,19 @@ This is a Template
 
 ***
 
+## 2018-07-31
+### @kellycarmody
+### What did I do yesterday?
+* Watched AWS video series that Celestino sent
+* Watched DynamoDB tutorials
+### What will I do / have I done today?
+* Investigate how get live stream tweets and process it
+### What blockers do I have?
+* May need some django knowledge or help from Celestino about django part
+
+
+
+
 ## 2018-07-30
 ### @celestinosalim
 ### What did I do yesterday?
