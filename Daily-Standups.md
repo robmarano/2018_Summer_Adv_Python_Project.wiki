@@ -22,11 +22,11 @@ This is a Template
 ### What will I do / have I done today?
 * Attempted to re-write some of the Tweepy API script for use with a lambda
 * Investigated Amazon lambda, looked at some benefits of using lambda vs. celery as event scheduler/for streaming tweets
-   *Originally thought that a benefit of celery is that it can work within django framework better, but there is a package 
-    called zappa that can be used to link django and lambda and doesn't look too complicated
+* Originally thought that a benefit of celery is that it can work within django framework better, but there is a package 
+called zappa that can be used to link django and lambda and doesn't look too complicated
 *Created an administrative account within my AWS account so I can install lambda
-    *Attempting to install and configure lambda now so I can pull in tweets and send to a dynamodb table using lambda 
-     scheduling, we can try celery and taskrabbit also, I just want to experiment with lambda and see which one is easier
+*Attempting to install and configure lambda now so I can pull in tweets and send to a dynamodb table using lambda 
+scheduling, we can try celery and taskrabbit also, I just want to experiment with lambda and see which one is easier
 ### What blockers do I have?
 * There are many steps involving installing AWS CLI etc. just to get lambda up and running
 * Lack knowledge of django to understand how all this would fit together inside django
