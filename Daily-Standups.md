@@ -15,6 +15,25 @@ This is a Template
 * Item 3
 
 ***
+
+# Team Daily Standups
+Answer the following at the beginning of each day:
+
+***
+
+
+## 2018-08-04
+### @yvr2
+
+### What will I do / have I done today?
+* Reviewed and posted meeting notes from Thursday
+* Retraced some steps with Celery, getting the task running again and looking through backends -- watched a detailed talk on Celery use cases and recommendations -- might not need a backend after all, 
+  * django-celery allows us to import django.config file into task scheduling script
+  * May not need a back-end after all, according to the overview I watched, the seems to be more for monitoring task    execution but I think we can have data put directly into DynamoDB database 
+* Researched AWS Lambda for task scheduling but concerned about switching gears to something different and having to learn from scratch. 
+### What blockers do I have?
+* There seem to be so many ways to accomplish the same task with different component stacks, trying to figure out which is most logical and efficient for our application can over-complicate things
+
 ## 2018-08-01
 ### @kellycarmody
 ### What did I do yesterday?
