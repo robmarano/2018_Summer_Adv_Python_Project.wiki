@@ -16,10 +16,15 @@ This is a Template
 
 ***
 
-# Team Daily Standups
-Answer the following at the beginning of each day:
 
-***
+## 2018-08-06
+### @yvr2
+
+### What will I do / have I done today?
+* Trying to merge API code into the decorator function I created to run the Celery task, currently coming up with an error but I'm troubleshooting.
+*Team meeting
+### What blockers do I have?
+* None
 
 
 ## 2018-08-04
