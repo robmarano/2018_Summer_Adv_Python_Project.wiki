@@ -16,6 +16,18 @@ This is a Template
 
 ***
 
+## 2018-08-08
+### @celestinosalim
+### What did I do yesterday?
+* Issued Certificate for our website
+
+### What will I do / have I done today?
+* Fixed all the issues that I had with the Login Page, now is secure and working.
+
+### What blockers do I have?
+* Need to figure out the output that we want, what users are gonna see when they log in.
+
+
 
 ## 2018-08-06
 ### @yvr2
