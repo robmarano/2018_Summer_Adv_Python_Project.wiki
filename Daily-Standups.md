@@ -15,6 +15,14 @@ This is a Template
 * Item 3
 
 ***
+## 2018-08-14
+### @vlad
+### What did I do today?
+
+* Fixed my code to save charts as pictures for Celestino
+
+### What will I do / have I done today?
+* Continue Work on the Project 
 
 ## 2018-08-08
 ### @celestinosalim
