@@ -22,6 +22,7 @@ I was trying to use lambda to do the scheduling instead of Celery for a while be
 •	Analyze tweets by keyword and state and output that analysis into dataframe charts
 •	Get a task scheduler running on Celery, pulling in tweets every 20 seconds
 •	Create a dynamodb table, inserting the tweets pulled in from Celery into the table (although the table is still not completely finished.
+•	Create a task chain using celery to attempt to pull in the information from twitter before dumping it into dynamodb
 
 I think towards the end we have been getting a good idea of how things should fit together, a lot of the time we put into this project went towards the research part. It’s mostly a matter of tying it all together now and polishing it up, putting it all in Django, testing it etc.
 We understand that the code is not necessarily up to an advanced level, in that it has not been tested, properly made use of modules and classes etc. Again, I think that we just did not have the time. We really did make an effort, but there were so many different parts to fit together, learning all about AWS, mockups etc. for the first time. As I mentioned earlier so many of us were unable to devote the time we would have liked to due to starting or interviewing for new positions. 
